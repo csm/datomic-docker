@@ -1,0 +1,6 @@
+ARG BASE_IMAGE=datomic-docker
+FROM ${BASE_IMAGE}
+
+WORKDIR /opt/datomic/docker
+
+ENTRYPOINT ["bb", "-m", "datomic-docker", "peer-server"]
